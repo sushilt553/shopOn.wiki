@@ -7,9 +7,9 @@
 | `email`         | string   | not null              |
 | `password`      | string   | not null              |
 | `isAdmin`       | string   | not null              |
-| `cartProducts`  | array    | default: []           |
-| `orderProducts` | array    | default: []           |
-| `rewards`       | integer  |                       |
+| `cartProducts`  | array    | default: [ ]          |
+| `orderProducts` | array    | default: [ ]          |
+| `rewards`       | integer  | default: 0            |
 | `date`          | datetime | not null              |
 ## `products`
 | column name   | data type| details               |
