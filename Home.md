@@ -1,0 +1,3 @@
+Welcome to the shopOn wiki!
+
+ShopOn (Dixie Mech clone) is a shopping app where users can shop items by category and earn reward points.
