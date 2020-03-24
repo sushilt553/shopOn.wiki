@@ -7,8 +7,8 @@
 | `email`         | string   | not null              |
 | `password`      | string   | not null              |
 | `isAdmin`       | string   | not null              |
-| `cartProducts`  | array    |                       |
-| `orderProducts` | array    |                       |
+| `cartProducts`  | array    | default: []           |
+| `orderProducts` | array    | default: []           |
 | `rewards`       | integer  |                       |
 | `date`          | datetime | not null              |
 ## `products`
