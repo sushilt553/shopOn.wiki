@@ -7,7 +7,7 @@
 * `GET` `/login`
    * displays the login form
 
-## Products
+## `products`
 
 * `GET` `/products`
    * displays all products
@@ -20,12 +20,12 @@
 * `DELETE` `/products/:id`
    * delete product
 
-## Categories
+## `categories`
 
 * `GET` `/categories/:name`
    * displays all products under category name
 
-## Search 
+## `search`
 
 * `GET` `/:name`
    * displays products by name
