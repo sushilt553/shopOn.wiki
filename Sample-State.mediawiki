@@ -40,7 +40,8 @@
      username: 'sirdemo',
      isAdmin: false,
      cartProducts: [1,2],
-     orderProducts: [4,3,2]
+     orderProducts: [4,3,2],
+     rewards: 112
     }
   }
 
