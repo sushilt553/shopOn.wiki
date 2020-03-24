@@ -1,0 +1,45 @@
+
+  {
+   entities: {
+    products: {
+      1: {
+        id: 1,
+        name: "Book-American Dirt",
+        price: 13.99,
+        description: "This book is about America Dirt",
+        category: 2
+      },
+      2: {
+        id: 2,
+        name: "Panda Shoes",
+        price: 112.99,
+        description: "Panda shoes is very comfortable.",
+        category: 3,
+      }
+    },
+    categories: {
+      1: {
+        id: 2
+        name: 'Books"
+      },
+       3: {
+        id: 3
+        name: 'Shoes"
+      }
+    },
+    categoryProducts: [1,3,4,5],
+    searchProducts: [2,3,7,9]
+  },
+  errors: {
+    login: ["User must be logged in to buy products"]
+  },
+  session: { 
+    isAuthenticated: true,
+    user: {
+     id: 2,
+     username: 'sirdemo',
+     cartProducts: [1,2],
+     orderProducts: [4,3,2]
+    }
+  }
+}
