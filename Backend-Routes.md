@@ -22,7 +22,7 @@
 
 ## `categories`
 
-* `GET` `/categories/:name`
+* `GET` `/categories/:category`
    * displays all products under category name
 
 ## `search`
