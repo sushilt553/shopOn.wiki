@@ -7,7 +7,7 @@
         name: "Book-American Dirt",
         price: 13.99,
         description: "This book is about America Dirt",
-        image_urls: "www.google.com",
+        image_urls: ["www.americandirt.com"],
         category: 2
       },
       2: {
@@ -15,6 +15,7 @@
         name: "Panda Shoes",
         price: 112.99,
         description: "Panda shoes is very comfortable.",
+        image_urls: ["www.pandashoes.com"],
         category: 3,
       }
     },
