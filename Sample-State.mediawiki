@@ -7,6 +7,7 @@
         name: "Book-American Dirt",
         price: 13.99,
         description: "This book is about America Dirt",
+        image_urls: "www.google.com",
         category: 2
       },
       2: {
