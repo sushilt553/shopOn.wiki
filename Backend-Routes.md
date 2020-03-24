@@ -1,5 +1,3 @@
-# Backend Routes
-
 ## `users`
 
 * `GET` `/signup`
